@@ -1,0 +1,12 @@
+{
+  "limit": 12, "reserve": 3,
+  "workers": {
+    "w1": {"roles":["check"], "engines":["local"], "available":true},
+    "w2": {"roles":["check","edit"], "engines":["manual"], "available":true},
+    "r1": {"roles":["review"], "engines":[], "available":true}
+  },
+  "tasks": {
+    "audit": {"goal":"Reconcile sample counts", "role":"check", "engines":["local","manual"], "depends":[], "cap":4, "checks":["sum","scope"]},
+    "brief": {"goal":"Write a one-paragraph summary", "role":"edit", "engines":["manual"], "depends":["audit"], "cap":3, "checks":["summary"]}
+  }
+}

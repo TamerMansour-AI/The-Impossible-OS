@@ -1,0 +1,10 @@
+[
+  {"id":"a1","op":"assign","task":"audit","worker":"w1","engine":"local"},
+  {"id":"x1","op":"release","task":"audit","assignment":"a1","worker":"w1","engine":"local","cost":1,"reason":"Stopped after a partial check"},
+  {"id":"off","op":"availability","worker":"w1","available":false},
+  {"id":"a2","op":"assign","task":"audit","worker":"w2","engine":"manual"},
+  {"id":"d1","op":"dissent","task":"audit","advisor":"r1","note":"Sample may omit returns"},
+  {"id":"p1","op":"receipt","task":"audit","assignment":"a2","worker":"w2","engine":"manual","cost":2,"evidence":{"sum":"Sample A = 2 and B = 3. Total = 5.","scope":"Gross units only, no returns data."}},
+  {"id":"r2","op":"accept","task":"audit","receipt":"p1","reviewer":"r1","note":"Recounted 2 + 3 = 5.","answers":{"d1":"Keep gross label. No net estimate."}},
+  {"id":"m1","op":"observe","metric":"deliveries","value":0,"source":"Synthetic dispatch register"}
+]

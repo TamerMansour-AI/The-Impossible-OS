@@ -1,0 +1,5 @@
+[
+  {"id":"a3","op":"assign","task":"brief","worker":"w2","engine":"manual"},
+  {"id":"p2","op":"receipt","task":"brief","assignment":"a3","worker":"w2","engine":"manual","cost":1,"evidence":{"summary":"The two sample groups total five gross units. Returns remain unknown."}},
+  {"id":"r3","op":"accept","task":"brief","receipt":"p2","reviewer":"r1","note":"Verified scope and count against audit.","answers":{}}
+]
